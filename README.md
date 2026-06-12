@@ -1,14 +1,14 @@
 # Adapter Pattern - Python Implementation
 
-## 📚 Descrição
+## Descrição
 
 Este é um repositório acadêmico que demonstra a implementação do **padrão de projeto Adapter** em Python. O padrão Adapter permite que interfaces incompatíveis trabalhem juntas, convertendo a interface de uma classe em outra interface esperada pelos clientes.
 
-### 🎯 Objetivo
+### Objetivo
 
 Demonstrar como usar o padrão Adapter para converter dados em formato XML para JSON, permitindo que uma biblioteca de análise (que trabalha com JSON) processe dados originalmente em XML.
 
-### 📖 Referência
+### Referência
 
 Implementação baseada na documentação do [Refactoring Guru - Adapter Pattern](https://refactoring.guru/design-patterns/adapter)
 
